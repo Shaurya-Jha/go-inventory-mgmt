@@ -42,7 +42,7 @@ type PageData struct {
 	Stats Stats
 	CategoryData []CategoryData
 	Filter string
-	Status string
+	StatusFilter string
 	SearchTerm string
 	ActiveTab string
 }
